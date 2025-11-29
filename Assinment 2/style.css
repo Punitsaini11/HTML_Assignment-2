@@ -1,0 +1,103 @@
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+      text-align: center;
+    }
+
+    h1 {
+      color: #e9654c;
+      margin-top: 40px;
+    }
+
+    /* Feature Icons */
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin: 40px 0;
+    }
+
+    .feature-item {
+      width: 120px;
+    }
+
+    .feature-item img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+
+    /* Cards Section */
+    .featured-title {
+      color: #e9654c;
+      font-size: 30px;
+      font-weight: bold;
+      margin-top: 40px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin: 40px 0;
+    }
+
+    .card {
+      width: 250px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .card button {
+      background: #a8564b;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    /* Gallery */
+    .gallery-title {
+      color: #d7543e;
+      font-size: 32px;
+      font-weight: bold;
+      margin-top: 60px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 40px 80px;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      height: 180px;
+    }
+
+    .gallery-item h3 {
+      margin: 10px 0 0;
+    }
+
+    .gallery-item p {
+      margin: 0;
+      color: #777;
+    }
+  
